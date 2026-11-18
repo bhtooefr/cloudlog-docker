@@ -1,6 +1,6 @@
 # NOTICE
 
-Please don't rely on this, I'm currently only forking this for my own needs, as [jk13xyz/cloudlog](https://github.com/jk13xyz/cloudlog) has been deprecated.
+Please don't rely on this, I'm currently only forking this for my own needs, as [jk13xyz/cloudlog](https://github.com/jk13xyz/cloudlog) has been deprecated. Additionally, there's now an official Docker image as of 2.8.22, although it sounds like it's primarily intended for development, so I'll keep maintaining this until I have time to check out the official image.
 
 # jk13xyz/cloudlog
 
@@ -18,13 +18,7 @@ I created it after the team behind Cloudlog decided to rescind any support for D
 
 ## Current version
 
-2.8.22
-
-### Please note
-
-Whenever this image is updated post-install, the version number will not update in Cloudlog under "Debug Information" and "Version Info". This is due to a slight oddity with Cloudlog since the version number is a value stored in the MySQL database.
-
-You can manually adjust the version number using phpMyAdmin (you can find the version number in the table "options"), however, adjusting this value is purely cosmetic and has no influence on functionality (other than displaying the wrong changelog when opening "Version Info").
+2.9.0
 
 ## Usage
 
