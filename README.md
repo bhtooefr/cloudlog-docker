@@ -10,7 +10,7 @@ I created it after the team behind Cloudlog decided to rescind any support for D
 
 ## Config
 
-- Based on php:8.2-apache,
+- Based on php:8.5-apache,
 - mod_rewrite enabled,
 - No "/index.php/" in the URL,
 - "Production" mode enabled by default,
