@@ -3,7 +3,7 @@ FROM php:8.5-apache
 
 # This is the important part.
 # Change the following line to specify the version of Cloudlog you want to install.        
-ARG VERSION=2.9.0
+ARG VERSION=3.0.0
 
 # Sets the PHP config up.
 RUN touch /usr/local/etc/php/conf.d/uploads.ini && \
