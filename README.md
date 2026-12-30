@@ -18,7 +18,7 @@ I created it after the team behind Cloudlog decided to rescind any support for D
 
 ## Current version
 
-3.0.0
+3.1.0
 
 ## Usage
 
